@@ -1,0 +1,19 @@
+# Data and generated artifacts (large; not for version control)
+dataset/
+output/
+work/
+*.pkl
+*.tsv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

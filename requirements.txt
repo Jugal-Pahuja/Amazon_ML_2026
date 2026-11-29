@@ -1,0 +1,9 @@
+# Business Entity Resolution pipeline — pinned dependencies
+# Python 3.11
+numpy==2.1.3
+scipy==1.17.1
+scikit-learn==1.7.0
+pandas==2.3.0
+rapidfuzz==3.14.6
+Unidecode==1.4.0
+xgboost==3.2.0
